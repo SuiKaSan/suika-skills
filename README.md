@@ -7,8 +7,7 @@
 | Skill | 用途 |
 |---|---|
 | [human-like-conversation](human-like-conversation/) | 对话全程的表达与保真准则：直接说内容、照实说、不用套话句式。新对话开始时 `/human-like-conversation` 调用一次，全程生效 |
-| [install-skill](install-skill/) | 在任何对话里说"请帮我安装 xxx"并附上 GitHub 链接，自动 clone、安装到本机，本地有集合仓库时顺便收编 |
-| [neat-freak](neat-freak/) | 知识收尾（洁癖）：开发完把项目文档、CLAUDE.md/AGENTS.md 规则、agent 记忆、工作区残留跟代码和真实运行态对齐，让下次会话或接手的人只有一个现役答案。说"洁癖"、"/neat"或"把文档记忆收个尾"时触发 |
+| [install-skill](install-skill/) | 在任何对话里说"请帮我安装 xxx"并附上 GitHub 链接，自动 clone、复制安装到本机，不动本仓库 |
 
 ## 安装
 
