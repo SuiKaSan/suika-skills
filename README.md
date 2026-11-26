@@ -1,4 +1,4 @@
-# my-skills
+# suika-skills
 
 个人的 AI 助手 skill 集合。每个子目录是一个 skill，`SKILL.md` 是入口。
 
@@ -18,24 +18,26 @@
 
 直接对 Claude Code 说（链接换成实际地址）：
 
-> 请帮我安装 install-skill：https://github.com/SuiKaSan/my-skills
+> 请帮我安装 install-skill：https://github.com/SuiKaSan/suika-skills
 
 装过一次后，以后装任何 GitHub 上的 skill 都只要一句"请帮我安装 xxx"+ 链接。
 
 ### Plugin marketplace（Claude Code 官方入口）
 
 ```
-/plugin marketplace add SuiKaSan/my-skills
+/plugin marketplace add SuiKaSan/suika-skills
 /plugin install human-like-conversation@my-skills
 /plugin install install-skill@my-skills
 /plugin install workflow-review@my-skills
 ```
 
+Claude Code 的 marketplace 标识仍为 `my-skills`。
+
 ### clone 后用安装脚本（要改源或想统一管理）
 
 ```sh
-git clone https://github.com/SuiKaSan/my-skills.git
-cd my-skills
+git clone https://github.com/SuiKaSan/suika-skills.git
+cd suika-skills
 ./install.sh                          # 装全部
 ./install.sh human-like-conversation  # 只装指定的
 ```
@@ -53,6 +55,8 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\human-like-co
 ```
 
 `./install.sh` 是复制安装，目标目录默认 `~/.claude/skills`（环境变量 `CLAUDE_SKILLS_DIR` 覆盖）。对已经用链接安装的 skill 重跑，会把链接换回复制版。
+
+Codex 用户可以把整个 skill 子目录复制到 `~/.agents/skills/`。例如将 `workflow-review/` 复制进去后，在新对话中用 `$workflow-review` 调用。直接安装到 Claude Code 的对应命令是 `/workflow-review`。
 
 ## 从 GitHub 安装别的 skill
 

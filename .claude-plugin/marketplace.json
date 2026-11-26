@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "个人 skill 集合，涵盖对话准则、skill 安装和 AI 工作流复盘",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
