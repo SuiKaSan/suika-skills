@@ -8,7 +8,7 @@
 |---|---|
 | [human-like-conversation](human-like-conversation/) | 对话全程的表达与保真准则：直接说内容、照实说、不用套话句式。新对话开始时 `/human-like-conversation` 调用一次，全程生效 |
 | [install-skill](install-skill/) | 在任何对话里说"请帮我安装 xxx"并附上 GitHub 链接，自动 clone、复制安装到本机，不动本仓库 |
-| [workflow-review](workflow-review/) | 从业务、需求、流程和架构层面独立复盘 AI 工作流，生成可离线阅读的 HTML 报告 |
+| [workflow-review](workflow-review/) | 还原 AI 工作流的实际入口、流程、业务规则和设计取舍，生成面向团队和负责人的离线 HTML 报告 |
 
 ## 安装
 

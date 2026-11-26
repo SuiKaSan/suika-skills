@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "个人 skill 集合，涵盖对话准则、skill 安装和 AI 工作流复盘",
-    "version": "0.3.1"
+    "version": "0.3.2"
   },
   "plugins": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "workflow-review",
-      "description": "从业务、需求、流程和架构层面复盘 AI 工作流，生成可离线阅读的 HTML 报告",
+      "description": "独立还原 AI 工作流的实际运行机制、关键设计与演进方向，生成可离线阅读的 HTML 报告",
       "source": "./",
       "strict": false,
       "skills": [
