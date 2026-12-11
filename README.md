@@ -9,6 +9,7 @@
 | [human-like-conversation](human-like-conversation/) | 对话全程的表达与保真准则：直接说内容、照实说、不用套话句式。新对话开始时 `/human-like-conversation` 调用一次，全程生效 |
 | [install-skill](install-skill/) | 在任何对话里说"请帮我安装 xxx"并附上 GitHub 链接，自动 clone、复制安装到本机，不动本仓库 |
 | [workflow-review](workflow-review/) | 复盘 AI 工作流的实际流程、核心机制、角色分工和设计取舍，生成面向团队及负责人的离线 HTML 文档网站 |
+| [curiosity-learning](curiosity-learning/) | 从感兴趣的问题出发理解概念和底层原理，梳理学习主线，给自主推理留出空间 |
 
 ## 安装
 
@@ -29,6 +30,7 @@
 /plugin install human-like-conversation@my-skills
 /plugin install install-skill@my-skills
 /plugin install workflow-review@my-skills
+/plugin install curiosity-learning@my-skills
 ```
 
 Claude Code 的 marketplace 标识仍为 `my-skills`。

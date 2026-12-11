@@ -4,8 +4,8 @@
     "name": "Chen"
   },
   "metadata": {
-    "description": "个人 skill 集合，涵盖对话准则、skill 安装和 AI 工作流复盘",
-    "version": "0.3.3"
+    "description": "个人 skill 集合，涵盖对话准则、skill 安装、AI 工作流复盘和好奇心驱动学习",
+    "version": "0.4.0"
   },
   "plugins": [
     {
@@ -33,6 +33,15 @@
       "strict": false,
       "skills": [
         "./workflow-review"
+      ]
+    },
+    {
+      "name": "curiosity-learning",
+      "description": "从感兴趣的问题出发，理解概念、底层原理和知识之间的联系",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./curiosity-learning"
       ]
     }
   ]
