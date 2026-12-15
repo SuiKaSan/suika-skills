@@ -10,6 +10,7 @@
 | [install-skill](install-skill/) | 在任何对话里说"请帮我安装 xxx"并附上 GitHub 链接，自动 clone、复制安装到本机，不动本仓库 |
 | [workflow-review](workflow-review/) | 复盘 AI 工作流的实际流程、核心机制、角色分工和设计取舍，生成面向团队及负责人的离线 HTML 文档网站 |
 | [curiosity-learning](curiosity-learning/) | 从感兴趣的问题出发理解概念和底层原理，梳理学习主线，给自主推理留出空间 |
+| [tech-article-writing](tech-article-writing/) | 技术文档的表达与保真准则，`human-like-conversation` 的文档版：复盘、改动说明、架构说明、代码流程说明这类由 AI 整理的文档，按直接、照实、无套话的准则写 |
 
 ## 安装
 
@@ -31,6 +32,7 @@
 /plugin install install-skill@my-skills
 /plugin install workflow-review@my-skills
 /plugin install curiosity-learning@my-skills
+/plugin install tech-article-writing@my-skills
 ```
 
 Claude Code 的 marketplace 标识仍为 `my-skills`。
